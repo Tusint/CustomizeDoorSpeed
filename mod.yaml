@@ -1,0 +1,3 @@
+title: "Customize Door Speed"
+description: "通过 config.json 精确自定义各类门的通电与未通电开关速度，不误伤遗迹门与火箭舱门。\nAuthor: Tusint"
+staticID: "CustomizeDoorSpeed"
